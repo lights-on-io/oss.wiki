@@ -1,5 +1,3 @@
-# eslint-plugin
-
 The eslint-plugin project contains all eslint configurations and custom rules written at LightsOn.
 
 ## Targets
